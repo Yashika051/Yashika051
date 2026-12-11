@@ -3,7 +3,7 @@
 
 
 
-
+<!--
 
 <div align="center">
 
@@ -89,14 +89,7 @@ I'm not chasing perfection, I'm chasing understanding. If a dataset confuses me,
 
  <div align="center">
 
-<!--
 
-### 🏆 GitHub Trophies
-
-<img src="https://github-profile-trophy.vercel.app/?username=Yashika051&theme=tokyonight&no-frame=true&row=1&column=7" width="100%" />
-
-</div> 
--->
 ---
 
 ### 💻 Technical Skills
@@ -135,6 +128,33 @@ Published at IC-AIDA 2026 — International Conference on AI-Driven Innovations 
 📄 [View full publication list on Google Scholar](https://scholar.google.com/citations?user=k00GSzIAAAAJ&hl=en&authuser=1)
 
 ![Data Mining](https://img.shields.io/badge/Data%20Mining-6A0DAD?style=for-the-badge) ![Blockchain](https://img.shields.io/badge/Blockchain-6A0DAD?style=for-the-badge) ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-6A0DAD?style=for-the-badge) ![Research Methodology](https://img.shields.io/badge/Research%20Methodology-6A0DAD?style=for-the-badge) ![Academic Writing](https://img.shields.io/badge/Academic%20Writing-6A0DAD?style=for-the-badge)
+
+---
+
+### 💼 Experience
+
+**SQL Data Analyst Intern** · Yuva Intern, Henry Harvin  
+*Sep 2026 – Oct 2026*
+
+- 🗄️ Cleaned and analyzed agricultural data in MySQL
+- 🌾 Evaluated crop production, yield and operating costs
+- 📊 Presented findings through visuals and reports with business recommendations
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Data Analysis](https://img.shields.io/badge/Data%20Analysis-6A0DAD?style=flat-square)
+
+---
+
+**Data Analytics Intern** · CodeAlpha  
+*Aug 2026 – Sep 2026*
+
+- 🔍 Ran EDA on Superstore sales data to find profit, customer and regional trends
+- 📈 Built an interactive Streamlit dashboard with filters and KPIs
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 ---
 
@@ -197,4 +217,7 @@ An AI-powered system to forecast patient demand, flag staffing shortages, and re
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Let's%20Connect%20🌐&fontSize=22&fontColor=ffffff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Let's%20Connect%20🌐&fontSize=22&fontColor=ffffff" width="100%"/> 
+
+
+-->
