@@ -527,7 +527,7 @@ I'm a final-year B.Tech CSIT student who likes knowing **why** things happen, no
 ```yaml
 looking_for: Data / Business Analyst roles, healthcare preferred
 learning:    Advanced SQL (window functions), A/B testing
-building:    Stroke risk prediction (ML + deep learning)
+building:    NeuroShield AI, explainable stroke risk prediction (team project)
 based_in:    Delhi, India
 ```
 
@@ -544,11 +544,16 @@ based_in:    Delhi, India
 <td width="50%"><a href="https://github.com/Yashika051/Food-Delivery-Delay-Analysis"><img src="assets/card-food.svg" width="100%" alt="Food Delivery Delay Analysis"/></a></td>
 <td width="50%"><a href="https://github.com/Yashika051/CodeAlpha_EDA_SuperstoreSales"><img src="assets/card-superstore.svg" width="100%" alt="Superstore Sales Analysis"/></a></td>
 </tr>
+<tr>
+<td colspan="2" align="center"><a href="https://github.com/Pragati75-stack/NeuroShield-AI"><img src="assets/card-stroke.svg" width="50%" alt="NeuroShield AI"/></a></td>
+</tr>
 </table>
 
 <div align="center">
 
 ▶️ [Try the StaffSense live demo](https://staffsense-ai.streamlit.app/) &nbsp;·&nbsp; *Click any card to open its repo*
+
+<sub>NeuroShield AI is a team project. **My part:** data cleaning, EDA, model training and the frontend.</sub>
 
 </div>
 
@@ -575,6 +580,8 @@ Aug–Sep 2026   Data Analytics Intern · CodeAlpha
 
 > 🎤 **Presented:** *Customer Segmentation for Market Analysis using Data Mining*
 > 2nd International Conference on Optimization Techniques in Engineering and Technology.
+
+> 🔄 **In progress:** *NeuroShield AI*, a paper on explainable stroke risk prediction with ML, deep learning and SHAP.
 
 📄 [Full publication list on Google Scholar](https://scholar.google.com/citations?user=k00GSzIAAAAJ&hl=en&authuser=1)
 
