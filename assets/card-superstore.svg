@@ -1,0 +1,17 @@
+<svg width="480" height="250" viewBox="0 0 480 250" xmlns="http://www.w3.org/2000/svg">
+  <style>.t{font-family:Consolas,Menlo,monospace}.s{font-family:'Segoe UI',Helvetica,Arial,sans-serif}</style>
+  <rect x="1" y="1" width="478" height="248" rx="16" fill="#0d1117" stroke="#30363d"/>
+  <rect x="24" y="24" width="36" height="4" rx="2" fill="#2E9EF7"/>
+  <text x="24" y="54" class="t" font-size="11" letter-spacing="1.5" fill="#2E9EF7">RETAIL · EDA</text>
+  <text x="24" y="88" class="s" font-size="22" font-weight="700" fill="#f0f6fc">Superstore Sales Analysis</text>
+  <text x="24" y="116" class="s" font-size="14" fill="#8b949e">Revenue, region and profit trends with an</text>
+  <text x="24" y="136" class="s" font-size="14" fill="#8b949e">interactive dashboard.</text>
+  <line x1="24" y1="154" x2="456" y2="154" stroke="#21262d"/>
+  <text x="24" y="188" class="t" font-size="26" font-weight="700" fill="#2E9EF7">9,994</text>
+  <text x="24" y="206" class="s" font-size="12" fill="#8b949e">records analyzed</text>
+  <text x="170" y="188" class="t" font-size="26" font-weight="700" fill="#2E9EF7">30%+</text>
+  <text x="170" y="206" class="s" font-size="12" fill="#8b949e">discounts hurt profit</text>
+  <text x="316" y="188" class="t" font-size="26" font-weight="700" fill="#2E9EF7">West</text>
+  <text x="316" y="206" class="s" font-size="12" fill="#8b949e">top region</text>
+  <text x="24" y="236" class="t" font-size="11" fill="#6e7681">Python · Plotly · Streamlit</text>
+</svg>
