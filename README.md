@@ -221,3 +221,268 @@ An AI-powered system to forecast patient demand, flag staffing shortages, and re
 
 
 -->
+
+
+
+
+
+
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Yashika&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20Healthcare%20Analytics%20%7C%20Storytelling%20with%20Data&descAlignY=60&descSize=16&animation=fadeIn" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Turning+messy+data+into+stories+worth+telling+%F0%9F%93%8A;Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Power+BI;Turning+Numbers+Into+Decisions" alt="Typing SVG" />
+
+<br><br>
+
+<a href="https://yashika051.github.io/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/yashika-puri-83a804294/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:yashika.puri035@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://kaggle.com/yashikapuri476" target="_blank"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
+<a href="https://scholar.google.com/citations?user=k00GSzIAAAAJ&hl=en&authuser=1" target="_blank"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white"/></a>
+
+<br><br>
+
+![Random Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/2-Data%20Internships-2E9EF7?style=for-the-badge&labelColor=1a1b27"/>
+<img src="https://img.shields.io/badge/2-Research%20Papers-9D7CD8?style=for-the-badge&labelColor=1a1b27"/>
+<img src="https://img.shields.io/badge/4-Analytics%20Projects-7AA2F7?style=for-the-badge&labelColor=1a1b27"/>
+<img src="https://img.shields.io/badge/R%C2%B2%200.89-Best%20Model-BB9AF7?style=for-the-badge&labelColor=1a1b27"/>
+
+</div>
+
+---
+
+## 👋 About Me
+
+> *"I'm not chasing perfection, I'm chasing understanding. If a dataset confuses me, that usually means I'm about to learn something."*
+
+I'm a final-year B.Tech CSIT student who likes knowing **why** things happen, not just *that* they happened. I turn messy data into clear answers using Python, SQL and Power BI, and I like building tools that people can actually use.
+
+My work spans healthcare forecasting, retail sales, delivery operations and lifestyle-based risk prediction. In every project I start with a question and end with a recommendation, not just a chart.
+
+<div align="center">
+
+| 🎯 Looking for | 🌱 Learning now | 🔧 In progress | 🌍 Based in |
+|:---:|:---:|:---:|:---:|
+| Data / Business Analyst roles, especially healthcare | Advanced SQL (window functions) and A/B testing | Stroke risk prediction using ML and deep learning | Delhi, India |
+
+</div>
+
+💬 *Ask me about:* data cleaning, Streamlit dashboards, or my 6 open Stack Overflow tabs.
+
+---
+
+## 🧭 How I Work
+
+<div align="center">
+
+| 🔍 **Ask** | ➡️ | 🧹 **Clean** | ➡️ | 🧪 **Explore** | ➡️ | 📊 **Visualize** | ➡️ | 💡 **Recommend** |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| a real question | | (always takes longer) | | until something shows up | | so others get it | | not just a chart |
+
+</div>
+
+---
+
+## 🔥 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏥 StaffSense
+**Hospital Staffing Forecast**
+
+Predicts patient demand, flags staffing shortages and helps managers plan staff allocation.
+
+- 📈 **R² 0.89**, **MAE 3.5 patients** on test data
+- 🧪 Synthetic dataset, 2,000+ records
+- 🧠 Explainable recommendations, not a black box
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+
+[🔗 Repo](https://github.com/Yashika051/StaffSense) · [▶️ Live demo](https://staffsense-ai.streamlit.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌿 Green & Intelligent Healthcare
+**Health Risk + Carbon Footprint Predictor**
+
+A web app that predicts a person's health risk category and carbon footprint from everyday lifestyle inputs.
+
+- 🤖 Two Random Forest models: classifier + regressor
+- 📊 Feature importance shows which habits drive results
+- 🖥️ Simple web form, no technical knowledge needed
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
+
+[🔗 Repo](https://github.com/Yashika051/Green-and-Intelligent-Healthcare)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🍔 Food Delivery Delay Analysis
+**SQL + Dashboard + Insight Deck**
+
+Analysis of 50 sample orders to find where and why deliveries run late.
+
+- ⏱️ **60%** of orders late, **traffic** caused half of delays
+- 🌆 **Dinner** 72% delayed vs lunch 48%
+- 🔧 Two restaurants at 100% delay rate flagged
+
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white"/>
+
+[🔗 Repo](https://github.com/Yashika051/Food-Delivery-Delay-Analysis)
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Superstore Sales Analysis
+**EDA + Interactive Dashboard**
+
+EDA on 9,994 retail sales records to understand revenue, customers, regions and profit.
+
+- 💰 West region led sales and profit
+- 📉 **Discounts above 30%** consistently reduced profit
+- 🎛️ Dashboard with dynamic filters and KPIs
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+
+[🔗 Repo](https://github.com/Yashika051/CodeAlpha_EDA_SuperstoreSales)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 💼 Experience
+
+<table>
+<tr>
+<td width="25%" align="center"><b>Sep 2026 – Oct 2026</b></td>
+<td>
+
+**SQL Data Analyst Intern**, Yuva Intern, Henry Harvin
+
+- 🗄️ Cleaned and analyzed agricultural data in MySQL
+- 🌾 Evaluated crop production, yield and operating costs, and presented findings with business recommendations
+
+</td>
+</tr>
+<tr>
+<td width="25%" align="center"><b>Aug 2026 – Sep 2026</b></td>
+<td>
+
+**Data Analytics Intern**, CodeAlpha
+
+- 🔍 Ran EDA on Superstore sales data to find profit, customer and regional trends
+- 📈 Built an interactive Streamlit dashboard with filters and KPIs
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📚 Research
+
+<table>
+<tr>
+<td width="12%" align="center">🏆<br><b>Published</b></td>
+<td>
+
+**Synergy of Blockchain and Artificial Intelligence for Adaptive Cybersecurity: A Decentralized Intelligence Framework**<br>
+IC-AIDA 2026, Jain (Deemed to be University), Bengaluru. Technically co-sponsored by IEEE Computational Intelligence Society.
+
+</td>
+</tr>
+<tr>
+<td width="12%" align="center">🎤<br><b>Presented</b></td>
+<td>
+
+**Customer Segmentation for Market Analysis using Data Mining**<br>
+2nd International Conference on Optimization Techniques in Engineering and Technology.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+📄 [Full publication list on Google Scholar](https://scholar.google.com/citations?user=k00GSzIAAAAJ&hl=en&authuser=1)
+
+</div>
+
+---
+
+## 💻 Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,java,mysql,postgres,pandas,numpy,sklearn,flask,powerbi,git,github&perline=11" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
+<img src="https://img.shields.io/badge/MS%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white"/>
+<img src="https://img.shields.io/badge/Polars-CD792C?style=for-the-badge&logo=polars&logoColor=white"/>
+<img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white"/>
+
+<br><br>
+
+`DBMS` · `Data Structures & Algorithms` · `OOPS` · `Computer Networks` · `Operating Systems`
+
+</div>
+
+---
+
+## 🎓 Education & Certifications
+
+<div align="center">
+
+| 🎓 Education | 📜 Certifications |
+|:---|:---|
+| **B.Tech, Computer Science & Information Technology**<br>Dronacharya Group of Institutions, Greater Noida<br>*Expected July 2027* | • Deloitte Australia Data Analytics Job Simulation (Forage)<br>• Generative AI Virtual Internship: IBM, NASSCOM, MeitY<br>• Microsoft Power BI for Beginners |
+
+</div>
+
+---
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yashika051&theme=tokyonight" width="48%" />
+<img src="https://streak-stats.demolab.com/?user=Yashika051&theme=tokyonight&hide_border=true" width="48%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Yashika051&theme=tokyonight" width="48%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Yashika051&theme=tokyonight" width="48%" />
+
+<br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Yashika051&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Let's%20Connect%20🌐&fontSize=22&fontColor=ffffff" width="100%"/>
+
+</div>
